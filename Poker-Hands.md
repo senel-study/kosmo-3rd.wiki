@@ -38,7 +38,7 @@ Sample Output
 ```
 White wins.
 Black wins.
-Black wins.
+Tie.
 Tie.
 ```
 
